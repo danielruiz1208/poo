@@ -1,0 +1,23 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compilados Java
+*.class
+
+# Logs
+*.log
+
+# Maven
+target/
+
+# Gradle
+.gradle/
+build/
+
+# Archivos temporales
+out/
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
